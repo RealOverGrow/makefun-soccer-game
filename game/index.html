@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Emberfield Cup — Rovers vs Harbour City</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0b1f14; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; font-family: Verdana, Geneva, sans-serif; }
+  #wrap { width: min(1280px, 100vw); }
+  canvas { display: block; width: 100%; height: auto; background: #2f8f4e; cursor: crosshair; }
+  #note { color: #cfe8d4; text-align: center; font-size: 12px; padding: 6px 0 0; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800"></canvas>
+  <div id="note">Emberfield Cup &middot; WASD / arrows to move &middot; Space shoot &middot; K pass &middot; Shift sprint &middot; mouse click shoots toward the click</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
